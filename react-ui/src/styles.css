@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, Segoe UI, sans-serif; color: #172033; background: #f4f7fb; }
+body { margin: 0; }
+main { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
+aside { background: #101827; color: #dfe7f3; padding: 26px 18px; display: flex; flex-direction: column; }
+.brand { letter-spacing: 2px; font-weight: 800; margin: 4px 10px 38px; }
+.brand span { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; background: #16b6a3; border-radius: 7px; }
+nav { display: grid; gap: 6px; }
+nav button { border: 0; background: transparent; color: #9eabc0; text-align: left; padding: 12px 14px; border-radius: 7px; }
+nav button.active { background: #1b2a42; color: white; }
+nav button:disabled, button:disabled { cursor:not-allowed; opacity:.55; }
+.analyst { margin-top: auto; border-top: 1px solid #28364a; padding: 18px 8px 0; display: flex; gap: 10px; align-items: center; }
+.analyst > div { display: grid; }.analyst small { color: #8d9ab0; }
+.analyst::first-letter { background: #34445d; }
+.content { padding: 34px 42px; }
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom: 28px; }
+header p { color:#7c8899; font-size:11px; letter-spacing:1.5px; margin:0 0 6px; }
+h1 { margin:0; font-size:28px; }.secure { color:#16866e; background:#e6f5f1; padding:8px 12px; border-radius:20px; font-size:12px; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:18px; }
+.stats article { background:white; border:1px solid #e5e9ef; border-radius:10px; padding:18px; display:grid; }
+.stats small { color:#7a8595; }.stats strong { font-size:28px; margin:8px 0 5px; }.stats span { font-size:12px; }.green { color:#18836d; }.red { color:#bd5a58; }
+.grid { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(280px,.75fr); gap:18px; }
+.panel { background:white; border:1px solid #e5e9ef; border-radius:10px; padding:20px; }
+.panel-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }.panel-head h2 { font-size:16px; margin:0; }.panel-head button { border:0; background:#eef3fa; color:#536b8d; border-radius:6px; padding:7px 10px; }
+table { width:100%; border-collapse:collapse; font-size:13px; }th { color:#909aab; text-align:left; font-size:10px; letter-spacing:.6px; border-bottom:1px solid #edf0f4; padding:10px 8px;}td { border-bottom:1px solid #edf0f4; padding:15px 8px;}
+.badge { font-size:11px; padding:5px 8px; border-radius:12px; }.approved { background:#def3ec; color:#17705e; }.review { background:#fff1d6; color:#956319; }.rejected { background:#fbe0df; color:#9e4543; }
+.ai { display:flex; flex-direction:column; }.ai textarea { resize:none; min-height:150px; border:1px solid #dde4ec; border-radius:8px; padding:12px; color:#445168; line-height:1.5; }.analyze { margin-top:10px; border:0; border-radius:7px; background:#128f7d; color:white; padding:11px; }.result { margin-top:12px; background:#edf7f4; border-radius:7px; padding:10px; display:flex; justify-content:space-between; }
+.case-action { border:0; background:#eef3fa; color:#536b8d; border-radius:6px; padding:7px 12px; }
+.empty-view { max-width:620px; }.empty-view p { color:#7a8595; }.empty-view .analyze { min-width:160px; }
+.component-loader { min-height:150px; display:flex; align-items:center; justify-content:center; gap:10px; color:#68758a; font-size:13px; }
+.spinner { width:24px; height:24px; display:inline-block; border:3px solid #d7e2ea; border-top-color:#128f7d; border-radius:50%; animation:spin .8s linear infinite; }
+.spinner.small { width:14px; height:14px; border-width:2px; border-color:rgba(255,255,255,.45); border-top-color:white; vertical-align:-3px; }
+.analyze { display:flex; align-items:center; justify-content:center; gap:8px; }
+.analysis-loader { min-height:72px; }.result strong { color:#445168; }
+@keyframes spin { to { transform:rotate(360deg); } }
+@media (max-width:900px) { main { grid-template-columns:1fr; } aside { display:none; }.stats { grid-template-columns:repeat(2,1fr); }.grid { grid-template-columns:1fr; }.content { padding:24px; } }
